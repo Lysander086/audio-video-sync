@@ -1,0 +1,42 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+env/
+ENV/
+
+# Video files (large files)
+*.mp4
+*.avi
+*.mov
+*.mkv
+*.webm
+
+# Audio files (original source files)
+*.mp3
+*.wav
+*.flac
+*.aac
+*.m4a
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Temporary files
+*.tmp
+temp_*
+*~
+
+# Logs
+*.log
